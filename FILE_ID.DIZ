@@ -1,0 +1,8 @@
+TKT Version 0.1 (02-nov-2001) for OS/2
+
+FREEWARE time-slicer DOS TSR utility for running
+DOS programs under OS/2. Prevents CPU hogging
+by DOS applications that poll the keyboard.
+Source code included.
+
+Author: Pieter Bras <pbras@pobox.com>
